@@ -12,7 +12,7 @@
    Save verification steps that you will need again as a script or a skill.
 3. Do not grade your own work.
    For a non-trivial change, get a review from a fresh context before you report done.
-   The no-mistakes review counts as this independent review for this project.
+   The Careful rigor review counts as this independent review for this project.
    Do not write a test that restates the implementation.
 4. One-way doors need a human.
    Get explicit approval before a Railway production deploy.
